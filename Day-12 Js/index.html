@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Customer Orders Management</h1>
+
+  <div>
+    <h3>Search Order</h3>
+    <input type="text" id="searchInput" placeholder="Enter Order ID or Customer Name" />
+    <button onclick="searchOrder()">Search</button>
+    <div id="searchResult"></div>
+  </div>
+
+  <div>
+    <h3>Total Revenue</h3>
+    <button onclick="calculateRevenue()">Calculate</button>
+    <div id="revenueResult"></div>
+  </div>
+
+  <div>
+    <h3>Filter Orders by Customer</h3>
+    <input type="text" id="filterInput" placeholder="Enter Customer Name" />
+    <button onclick="filterOrders()">Filter</button>
+    <div id="filterResult"></div>
+  </div>
+
+  <!-- mp-1 -->
+    <h1>Inventory Management System</h1>
+
+  <div>
+    <h3>Check Stock Availability</h3>
+    <input type="text" id="searchInput" placeholder="Enter Product ID or Name" />
+    <button onclick="checkStock()">Check</button>
+    <div id="stockResult"></div>
+  </div>
+
+  <div>
+    <h3>Update Inventory</h3>
+    <input type="text" id="updateId" placeholder="Product ID" />
+    <input type="number" id="updateQty" placeholder="Quantity (+/-)" />
+    <button onclick="updateInventory()">Update</button>
+    <div id="updateResult"></div>
+  </div>
+
+  <div>
+    <h3>Total Inventory Value</h3>
+    <button onclick="calculateInventoryValue()">Calculate</button>
+    <div id="valueResult"></div>
+  </div>
+
+  <!-- mp-2 -->
+
+   <h1>Library Book Management System</h1>
+
+  <div>
+    <h3>Search Books</h3>
+    <input type="text" id="searchInput" placeholder="Enter Title, Author, or Genre" />
+    <button onclick="searchBooks()">Search</button>
+    <div id="searchResult"></div>
+  </div>
+
+  <div>
+    <h3>Issue or Return Book</h3>
+    <input type="text" id="bookIdInput" placeholder="Book ID" />
+    <input type="text" id="borrowerInput" placeholder="Borrower Name (leave blank to return)" />
+    <button onclick="updateBookStatus()">Update Status</button>
+    <div id="statusResult"></div>
+  </div>
+
+  <div>
+    <h3>Available Books</h3>
+    <button onclick="listAvailableBooks()">Show Available Books</button>
+    <div id="availableBooks"></div>
+  </div>
+
+  <script src="Day-12.js"></script>
+</body>
+</html>
